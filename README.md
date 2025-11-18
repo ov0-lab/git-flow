@@ -123,7 +123,7 @@
   ```
 - 在远程创建发行版
 
-### release-0.1.0分支合并入dev分支
+### 主分支合并入dev分支
 
 - 切换到dev分支
   ```bash
@@ -133,9 +133,9 @@
   ```bash
   git pull
   ```
-- 合并release-0.1.0分支
+- 合并main分支
   ```bash
-  git merge --no-ff release-0.1.0
+  git merge --no-ff main
   ```
 - 推送到远程
   ```bash
