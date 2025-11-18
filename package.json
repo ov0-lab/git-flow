@@ -1,14 +1,14 @@
 {
   "name": "git-flow",
-  "version": "0.1.0",
-  "description": "git 协作工作流测试",
+  "version": "0.1.1",
+  "description": "git 简要团队协作工作流命令",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "repository": {
     "type": "git",
-    "url": "https://gitee.com/V2233/git-flow.git"
+    "url": "https://gitee.com/ov0-lab/git-flow.git"
   },
   "author": "",
   "license": "ISC"
