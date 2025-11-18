@@ -113,13 +113,13 @@
   ```bash
   git tag -a v0.1.0 main -m "Release v0.1.0: 新packages/featureA"
   ```
-- 推送tags
-  ```bash
-  git push --tags
-  ```
 - 推送到远程
   ```bash
   git push
+  ```
+- 推送tags
+  ```bash
+  git push --tags
   ```
 - 在远程创建发行版
 
